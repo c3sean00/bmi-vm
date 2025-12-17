@@ -64,7 +64,7 @@ app/src/main/java/com/example/bmi_vm/
 The app uses Material 3 design with:
 
 Dynamic color support (Android 12+)
-Light and dark theme support
+Light and dark theme support 
 Purple, pink, and grey color palette
 📱 Usage
 Enter your height in centimeters (e.g., 175)
